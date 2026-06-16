@@ -51,3 +51,11 @@ sensitivity = pd.DataFrame(
 
 print("\nFair Value Per Share Sensitivity\n")
 print(sensitivity)
+
+sensitivity.to_csv(
+    "data/sensitivity_analysis.csv"
+)
+
+print(
+    "\nSaved to data/sensitivity_analysis.csv"
+)
